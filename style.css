@@ -1,0 +1,161 @@
+    body{
+        height: auto;
+        background-color: black;
+    }
+    .head{
+        height: 12vh;
+    }
+    .con-card{
+        height: auto;
+       
+        place-content: center;
+        place-items: center;
+
+        & .item-mv{
+            height: 300px;
+            position: relative;
+            transition: 0.3s all;
+            & img{
+                width: 100%;
+                height: 100%;
+
+            }
+            & p{
+                top: 3%;
+                left: 3%;
+                background-color: rgba(255, 0, 0, 0.432);
+            }
+            & .date-time{
+                bottom: 2%;
+                
+            }
+        }
+        & .item-mv:hover{
+            transform: scale(1.1);
+        }
+    }
+@media (min-width:320px) and (max-width:767px) {
+    body{
+        height: auto;
+    }
+    .main-con{
+        width: 100%;
+        height: auto;
+    }
+    .main-con img{
+        height: 550px;
+    }
+     .main-con .text-con{
+        top: 20%;
+        left: 15%;
+        width: 70%;
+        height: 70%;
+    }
+    .main-con .text-con button{
+        background-color: orange;
+        transition: 0.3s all;
+        color: white;
+        box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+    }
+     .main-con .text-con button:hover{
+        transition: 0.3s all;
+        background-color: rgba(255, 0, 0, 0.47);
+        transform: scale(1.1);
+     }
+     .main-con .text-con h1 {
+        font-family: Algerian;
+        color: orange;
+        font-size: 40px;
+        & span {
+            color: purple;
+        }
+    }
+    
+}
+@media (min-width:768px) and (max-width:1279px) {
+    body{
+        height: auto;
+    }
+    .main-con{
+        width: 100%;
+        height: auto;
+    }
+    .main-con img{
+        height: 600px;
+    }
+     .main-con .text-con{
+        top: 25%;
+        left: 15%;
+         width: 70%;
+        height: 70%;
+    }
+    .main-con .text-con h1 {
+        font-family: Algerian;
+        color: orange;
+        font-size: 50px;
+        & span {
+            color: purple;
+        }
+    }
+    .main-con .text-con p{
+        font-size: 25px;
+     }
+     .main-con .text-con button{
+        background-color: orange;
+        transition: 0.3s all;
+        color: #ffffff;
+        font-size: 20px;
+        box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+    }
+     .main-con .text-con button:hover{
+        transition: 0.3s all;
+        background-color: rgba(255, 0, 0, 0.47);
+        transform: scale(1.1);
+     }
+    
+    
+}
+
+@media (min-width:1280px) and (max-width:1580px) {
+    body{
+        height: auto;
+    }
+    .main-con{
+        width: 100%;
+        height: auto;
+    }
+    .main-con img{
+        height: 730px;
+    }
+    
+    .main-con .text-con{
+        top: 30%;
+        left: 20%;
+          width: 60%;
+        height: 50%;
+    }
+    .main-con .text-con h1 {
+        font-family: Algerian;
+        color: orange;
+        font-size: 90px;
+        & span {
+            color: purple;
+        }
+    }
+     .main-con .text-con p{
+        font-size: 35px;
+     }
+
+      .main-con .text-con button{
+        background-color: orange;
+        transition: 0.3s all;
+        color: white;
+        font-size: 30px;
+        box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+    }
+     .main-con .text-con button:hover{
+        transition: 0.3s all;
+        background-color: rgba(255, 0, 0, 0.47);
+        transform: scale(1.1);
+     }
+}
